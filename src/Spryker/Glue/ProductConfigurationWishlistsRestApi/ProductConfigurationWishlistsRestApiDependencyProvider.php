@@ -77,6 +77,8 @@ class ProductConfigurationWishlistsRestApiDependencyProvider extends AbstractBun
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ProductConfigurationWishlistsRestApiExtension\Dependency\Plugin\ProductConfigurationPriceMapperPluginInterface>
      */
     protected function getProductConfigurationPriceMapperPlugins(): array
@@ -85,6 +87,8 @@ class ProductConfigurationWishlistsRestApiDependencyProvider extends AbstractBun
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ProductConfigurationWishlistsRestApiExtension\Dependency\Plugin\RestProductConfigurationPriceMapperPluginInterface>
      */
     protected function getRestProductConfigurationPriceMapperPlugins(): array
